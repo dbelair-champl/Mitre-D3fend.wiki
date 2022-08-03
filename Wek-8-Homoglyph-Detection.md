@@ -4,4 +4,4 @@ OS: Windows
 
 Application: Java ([Code from Github](https://github.com/codebox/homoglyph))
 
-Testing:
+Testing: I imported the code in javascript and it successfully detected all of the several homoglyphs and homographs I tested against it.
