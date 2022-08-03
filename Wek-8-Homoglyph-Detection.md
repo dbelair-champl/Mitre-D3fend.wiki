@@ -1,4 +1,4 @@
-**Mitre D3fend Artifact**: Network Isolation - [DNS Denylisting](https://d3fend.mitre.org/technique/d3f:DNSDenylisting/)
+**Mitre D3fend Artifact**: Network Isolation - [Homoglyph Detection](https://d3fend.mitre.org/technique/d3f:HomoglyphDetection/)
 
 OS: Windows
 
